@@ -37,3 +37,4 @@
 - [ADR-002-auth-database-and-byok-vault.md](decisions/ADR-002-auth-database-and-byok-vault.md)
 - [ADR-003-web-editor-streaming-and-initial-provider.md](decisions/ADR-003-web-editor-streaming-and-initial-provider.md)
 - [ADR-004-m1-application-foundation-and-contracts.md](decisions/ADR-004-m1-application-foundation-and-contracts.md)
+- [ADR-005-m2-web-workspace-storage-and-editor.md](decisions/ADR-005-m2-web-workspace-storage-and-editor.md)

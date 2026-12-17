@@ -5,7 +5,7 @@ Resolve before implementing affected features; do not silently assume.
 1. **Resolved:** Final brand spelling/capitalization is `TORQ`.
 2. **Resolved ([ADR-003](ADR-003-web-editor-streaming-and-initial-provider.md)):** Initial launch targets Portal + Web, with CLI/IDE/Extensions marked `Planned`.
 3. First target user: individual developers, students, or teams?
-4. Which clients require accounts; can Web sample workspaces run anonymously pre-login?
+4. **Partially resolved ([ADR-005](ADR-005-m2-web-workspace-storage-and-editor.md)):** Web sample workspaces run anonymously pre-login in M2 via browser-local IndexedDB persistence and read-only `GET /api/v1/workspaces/sample`; authenticated ownership for DB-backed workspaces and BYOK credentials arrives in M3, while exact account requirements for later clients (`CLI`/`IDE`/`Extensions`) remain deferred to M6–M8.
 5. **Resolved ([ADR-001](ADR-001-tech-stack-and-monorepo.md)):** Monorepo (`apps/frontend/*`, `apps/backend/*`, `packages/*`) using `npm` workspaces.
 6. **Resolved ([ADR-001](ADR-001-tech-stack-and-monorepo.md)):** TypeScript stack—Next.js (`portal`, `web`) + Node.js/Fastify (`api`).
 7. **Resolved ([ADR-002](ADR-002-auth-database-and-byok-vault.md)):** Drizzle ORM with SQLite (local dev) and PostgreSQL (production); file storage & hosting/regions remain open before staging/prod deploy.
