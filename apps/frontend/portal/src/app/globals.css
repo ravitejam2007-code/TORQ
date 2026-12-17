@@ -1,0 +1,84 @@
+@import '@torq/config/theme/obsidian-mono.css';
+
+.torq-container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.torq-page {
+  padding: 2.5rem 0 4rem;
+}
+
+.torq-surface {
+  background-color: var(--torq-surface);
+  border: 1px solid var(--torq-border);
+  border-radius: var(--torq-radius-md);
+}
+
+.torq-muted {
+  color: var(--torq-text-secondary);
+}
+
+.torq-mono {
+  font-family: var(--torq-font-mono);
+}
+
+.torq-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--torq-radius-sm);
+  border: 1px solid var(--torq-border);
+  background-color: var(--torq-bg);
+  color: var(--torq-text-secondary);
+  font-family: var(--torq-font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.torq-badge-accent {
+  border-color: var(--torq-accent);
+  color: var(--torq-accent);
+}
+
+.torq-badge-error {
+  border-color: var(--torq-error);
+  color: var(--torq-error);
+}
+
+.torq-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.55rem 1rem;
+  border-radius: var(--torq-radius-sm);
+  border: 1px solid var(--torq-border);
+  background-color: var(--torq-surface);
+  color: var(--torq-text-primary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.torq-btn:hover:not(:disabled) {
+  border-color: var(--torq-text-secondary);
+}
+
+.torq-btn-primary {
+  border-color: var(--torq-accent);
+  color: var(--torq-accent);
+  background-color: rgba(0, 229, 195, 0.08);
+}
+
+.torq-btn-primary:hover:not(:disabled) {
+  background-color: rgba(0, 229, 195, 0.16);
+}
+
+.torq-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

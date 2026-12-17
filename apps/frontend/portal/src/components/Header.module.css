@@ -1,0 +1,79 @@
+.header {
+  border-bottom: 1px solid var(--torq-border);
+  background-color: var(--torq-surface);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 3.75rem;
+}
+
+.brandGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brand {
+  font-family: var(--torq-font-mono);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--torq-text-primary);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.navLink {
+  padding: 0.4rem 0.65rem;
+  border-radius: var(--torq-radius-sm);
+  font-size: 0.875rem;
+  color: var(--torq-text-secondary);
+  border: 1px solid transparent;
+}
+
+.navLink:hover {
+  color: var(--torq-text-primary);
+  border-color: var(--torq-border);
+}
+
+.navLinkActive {
+  color: var(--torq-accent);
+  border-color: var(--torq-border);
+  background-color: var(--torq-bg);
+}
+
+.menuButton {
+  display: none;
+}
+
+.mobileNav {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+  }
+
+  .menuButton {
+    display: inline-flex;
+  }
+
+  .mobileNav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 0.75rem 1.25rem 1rem;
+    border-top: 1px solid var(--torq-border);
+    background-color: var(--torq-surface);
+  }
+}

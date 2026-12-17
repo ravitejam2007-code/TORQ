@@ -1,0 +1,76 @@
+:root {
+  color-scheme: dark;
+
+  --torq-bg: #0b0b0c;
+  --torq-surface: #121214;
+  --torq-border: #27272a;
+  --torq-text-primary: #f4f4f5;
+  --torq-text-secondary: #a1a1aa;
+  --torq-accent: #00e5c3;
+  --torq-error: #ff5c7a;
+
+  --torq-radius-sm: 4px;
+  --torq-radius-md: 6px;
+  --torq-font-sans:
+    ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --torq-font-mono:
+    ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--torq-bg);
+  color: var(--torq-text-primary);
+  font-family: var(--torq-font-sans);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--torq-accent);
+  outline-offset: 2px;
+}
+
+.torq-skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 1000;
+  padding: 0.625rem 1rem;
+  background: var(--torq-surface);
+  color: var(--torq-accent);
+  border: 1px solid var(--torq-accent);
+  border-radius: var(--torq-radius-sm);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.torq-skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

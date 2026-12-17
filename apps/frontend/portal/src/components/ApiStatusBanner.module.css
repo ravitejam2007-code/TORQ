@@ -1,0 +1,23 @@
+.banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 1.1rem;
+  background-color: var(--torq-surface);
+  border: 1px solid var(--torq-border);
+  border-radius: var(--torq-radius-md);
+  font-size: 0.875rem;
+}
+
+.left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.errorText {
+  color: var(--torq-error);
+}

@@ -4,6 +4,7 @@ dist/
 out/
 coverage/
 package-lock.json
+next-env.d.ts
 docs/product/
 docs/architecture/
 docs/api/

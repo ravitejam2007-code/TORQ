@@ -1,0 +1,26 @@
+.footer {
+  margin-top: auto;
+  border-top: 1px solid var(--torq-border);
+  background-color: var(--torq-surface);
+  padding: 1.5rem 0;
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: var(--torq-text-secondary);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.links a:hover {
+  color: var(--torq-text-primary);
+}

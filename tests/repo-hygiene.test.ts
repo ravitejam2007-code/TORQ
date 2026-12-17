@@ -177,7 +177,14 @@ describe('repository documentation and hygiene baseline', () => {
       workspaces?: string[];
     };
     expect(rootPkg.workspaces).toEqual(['apps/frontend/*', 'apps/backend/*', 'packages/*']);
-    expect(findWorkspacePackageDirs(REPO_ROOT)).toEqual([]);
+    expect(findWorkspacePackageDirs(REPO_ROOT)).toEqual([
+      'packages/config',
+      'packages/contracts',
+      'packages/shared',
+      'apps/backend/api',
+      'apps/frontend/portal',
+      'apps/frontend/web',
+    ]);
 
     const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'torq-ws-'));
     try {
@@ -212,7 +219,14 @@ describe('repository documentation and hygiene baseline', () => {
         JSON.stringify({ name: 'ignored' }),
       );
 
-      expect(findWorkspacePackageDirs(tempDir)).toEqual(expectedWorkspaces);
+      expect(findWorkspacePackageDirs(tempDir)).toEqual([
+        'packages/config',
+        'packages/contracts',
+        'packages/shared',
+        'apps/backend/api',
+        'apps/frontend/portal',
+        'apps/frontend/web',
+      ]);
     } finally {
       fs.rmSync(tempDir, { recursive: true, force: true });
     }

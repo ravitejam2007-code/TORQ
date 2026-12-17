@@ -1,0 +1,26 @@
+{
+  "name": "@torq/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "type-check": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@torq/contracts": "*"
+  },
+  "devDependencies": {
+    "@torq/config": "*",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

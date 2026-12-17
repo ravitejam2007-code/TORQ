@@ -1,0 +1,133 @@
+.shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.topBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 1rem;
+  border-bottom: 1px solid var(--torq-border);
+  background-color: var(--torq-surface);
+}
+
+.topLeft,
+.topRight {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.brand {
+  font-family: var(--torq-font-mono);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.06em;
+}
+
+.mobileTabs {
+  display: none;
+}
+
+.grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr) 320px;
+  min-height: 0;
+}
+
+.pane {
+  padding: 1rem;
+  border-right: 1px solid var(--torq-border);
+  overflow-y: auto;
+}
+
+.paneLast {
+  border-right: none;
+}
+
+.paneTitle {
+  margin: 0 0 0.65rem;
+  font-family: var(--torq-font-mono);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--torq-text-secondary);
+}
+
+.card {
+  padding: 1rem;
+  background-color: var(--torq-surface);
+  border: 1px solid var(--torq-border);
+  border-radius: var(--torq-radius-md);
+}
+
+.muted {
+  color: var(--torq-text-secondary);
+  font-size: 0.875rem;
+}
+
+.list {
+  margin: 0.5rem 0 0;
+  padding-left: 1.1rem;
+  color: var(--torq-text-secondary);
+  font-size: 0.85rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.errorBox {
+  margin: 0.75rem 1rem 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--torq-error);
+  border-radius: var(--torq-radius-sm);
+  background-color: rgba(255, 92, 122, 0.08);
+  color: var(--torq-error);
+  font-size: 0.85rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.statusBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.5rem 1rem;
+  border-top: 1px solid var(--torq-border);
+  background-color: var(--torq-surface);
+  font-family: var(--torq-font-mono);
+  font-size: 0.75rem;
+  color: var(--torq-text-secondary);
+}
+
+@media (max-width: 960px) {
+  .mobileTabs {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.6rem 1rem;
+    border-bottom: 1px solid var(--torq-border);
+    background-color: var(--torq-bg);
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pane {
+    border-right: none;
+  }
+
+  .hiddenMobile {
+    display: none;
+  }
+}
